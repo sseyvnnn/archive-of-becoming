@@ -1,0 +1,28 @@
+.pin {
+  position: absolute;
+  top: -6px;
+  left: var(--offset);
+  transform: translateX(-50%);
+  z-index: 5;
+  pointer-events: none;
+}
+
+.head {
+  display: block;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 30%, #b7ada0 0%, var(--pin-metal) 45%, var(--pin-metal-dark) 100%);
+  box-shadow: 0 1px 1px rgba(255, 255, 255, 0.25) inset, 0 2px 3px rgba(0, 0, 0, 0.4);
+}
+
+.shadow {
+  position: absolute;
+  top: 7px;
+  left: 1px;
+  width: 8px;
+  height: 3px;
+  border-radius: 50%;
+  background: rgba(0, 0, 0, 0.28);
+  filter: blur(1px);
+}

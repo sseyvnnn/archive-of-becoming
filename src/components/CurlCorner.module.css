@@ -1,0 +1,23 @@
+.curl {
+  position: absolute;
+  width: 22px;
+  height: 22px;
+  z-index: 4;
+  pointer-events: none;
+}
+
+.bottom-right {
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(135deg, transparent 50%, rgba(0, 0, 0, 0.22) 50.5%, rgba(239, 233, 222, 0.85) 62%, rgba(210, 200, 178, 0.9) 100%);
+  clip-path: polygon(100% 0%, 100% 100%, 0% 100%);
+  box-shadow: -3px -3px 6px rgba(0, 0, 0, 0.18);
+}
+
+.bottom-left {
+  left: 0;
+  bottom: 0;
+  background: linear-gradient(-135deg, transparent 50%, rgba(0, 0, 0, 0.22) 50.5%, rgba(239, 233, 222, 0.85) 62%, rgba(210, 200, 178, 0.9) 100%);
+  clip-path: polygon(0% 0%, 0% 100%, 100% 100%);
+  box-shadow: 3px -3px 6px rgba(0, 0, 0, 0.18);
+}

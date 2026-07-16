@@ -1,0 +1,52 @@
+:root {
+  /* --- typography --- */
+  --font-mono: "IBM Plex Mono", "Geist Mono", "Courier Prime", ui-monospace, monospace;
+
+  /* --- restrained archival palette --- */
+  /* concrete is a physically lit, pale neutral-gray poured wall — a real
+     photographed surface, not a black void and not a warm-toned backdrop */
+  --concrete-900: #322f29;
+  --concrete-800: #48453c;
+  --concrete-700: #5a564a;
+  --concrete-600: #6d685a;
+  --concrete-500: #827c6b;
+  --concrete-400: #948e7c;
+  --concrete-300: #a8a49a;
+  --concrete-200: #b7b3a8;
+  --concrete-100: #c3bfb4;
+  --paper-off-white: #efe9de;
+  --paper-cream: #e6dcc6;
+  --paper-cream-dark: #d9cca9;
+  --paper-aged: #ded1ac;
+  --ink-black: #141311;
+  --ink-charcoal: #2a2824;
+  --ink-soft: #4b463d;
+  --tape-cream: rgba(233, 224, 200, 0.82);
+  --pin-metal: #8a8378;
+  --pin-metal-dark: #5c584e;
+  --accent-warm: #a9744c;
+
+  /* restrained color drawn from project mediums — never saturated UI color */
+  --muted-blue: #64717d;
+  --muted-blue-deep: #414d58;
+  --muted-purple: #74697e;
+  --muted-purple-deep: #4c4353;
+  --faded-brown: #8f7255;
+  --faded-brown-deep: #5f4a34;
+  --muted-rust: #97653f;
+
+  /* --- surface shadows (kept subtle, no glow) --- */
+  --shadow-rest: 0 1px 2px rgba(0, 0, 0, 0.28), 0 6px 14px rgba(0, 0, 0, 0.22);
+  --shadow-lift: 0 3px 6px rgba(0, 0, 0, 0.32), 0 16px 30px rgba(0, 0, 0, 0.34);
+  --shadow-focus: 0 10px 26px rgba(0, 0, 0, 0.4);
+
+  /* --- layout rhythm --- */
+  --radius-card: 2px;
+  --border-hairline: 1px solid rgba(20, 19, 17, 0.14);
+
+  --z-wall: 1;
+  --z-identity: 40;
+  --z-selected: 500;
+  --z-modal: 900;
+  --z-enter: 1000;
+}

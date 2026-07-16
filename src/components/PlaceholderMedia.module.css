@@ -1,0 +1,25 @@
+.placeholder {
+  position: absolute;
+  inset: 0;
+  background-color: #302c26;
+  display: flex;
+  align-items: flex-end;
+  justify-content: flex-start;
+  overflow: hidden;
+}
+
+.placeholder.dim {
+  filter: grayscale(0.3) brightness(0.85);
+}
+
+.tag {
+  font-size: 8px;
+  letter-spacing: 0.08em;
+  color: rgba(239, 233, 222, 0.38);
+  padding: 6px 8px;
+  font-family: var(--font-mono);
+}
+
+.small .tag {
+  display: none;
+}

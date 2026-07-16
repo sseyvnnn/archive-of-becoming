@@ -1,0 +1,146 @@
+.card {
+  position: absolute;
+  transform-style: preserve-3d;
+}
+
+.tilt {
+  width: 100%;
+  height: 100%;
+  perspective: 900px;
+  transform-style: preserve-3d;
+}
+
+.panel {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  background: var(--paper-off-white);
+  border: var(--border-hairline);
+  box-shadow: var(--shadow-rest);
+  overflow: hidden;
+  transition: box-shadow 0.28s ease, filter 0.28s ease;
+  cursor: default;
+}
+
+.panel[role="button"] {
+  cursor: pointer;
+}
+
+.panel[role="button"]:hover,
+.panel[role="button"]:focus-visible {
+  box-shadow: var(--shadow-lift);
+  filter: contrast(1.06);
+}
+
+.panel[role="button"]:focus-visible {
+  outline: 2px solid var(--paper-off-white);
+  outline-offset: 2px;
+}
+
+.mediaWrap {
+  position: absolute;
+  inset: 0;
+}
+
+.scrim {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 46%;
+  background: linear-gradient(180deg, rgba(20, 19, 17, 0) 0%, rgba(20, 19, 17, 0.62) 100%);
+  pointer-events: none;
+}
+
+.accession {
+  position: absolute;
+  left: 6px;
+  bottom: 5px;
+  font-size: 8px;
+  letter-spacing: 0.06em;
+  color: rgba(239, 233, 222, 0.75);
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.6);
+  font-family: var(--font-mono);
+  z-index: 2;
+}
+
+.caption {
+  position: absolute;
+  left: 10px;
+  right: 10px;
+  bottom: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  z-index: 2;
+  pointer-events: none;
+}
+
+.title {
+  color: var(--paper-off-white);
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 0.01em;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.5);
+}
+
+.category {
+  color: rgba(239, 233, 222, 0.72);
+  font-size: 9.5px;
+  letter-spacing: 0.03em;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.5);
+}
+
+.edgeShadow {
+  position: absolute;
+  inset: 0;
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.04), inset 0 -14px 22px -18px rgba(0, 0, 0, 0.5);
+  pointer-events: none;
+}
+
+.selected {
+  pointer-events: none;
+}
+
+.dimmed .panel[role="button"] {
+  cursor: default;
+}
+
+.stacked {
+  position: static;
+}
+
+.stacked .panel {
+  box-shadow: var(--shadow-rest);
+}
+
+/* resting shadow strength varies per card — a light stack of prints doesn't
+   all sit at the same physical depth against the wall */
+.shadow0 {
+  box-shadow: 0 1px 1px rgba(0, 0, 0, 0.2), 0 3px 7px rgba(0, 0, 0, 0.16);
+}
+
+.shadow1 {
+  box-shadow: var(--shadow-rest);
+}
+
+.shadow2 {
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.34), 0 10px 20px rgba(0, 0, 0, 0.3);
+}
+
+/* a handful of pieces read as older than the rest of the wall — slightly
+   desaturated, a touch warmer, with faint foxing near the edges */
+.aged {
+  filter: sepia(0.16) saturate(0.82) brightness(0.97);
+}
+
+.aged::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+  pointer-events: none;
+  background:
+    radial-gradient(60px 46px at 92% 8%, rgba(151, 101, 63, 0.16), transparent 72%),
+    radial-gradient(50px 40px at 6% 94%, rgba(151, 101, 63, 0.12), transparent 70%);
+}

@@ -1,0 +1,65 @@
+@import "./tokens.css";
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  background: var(--concrete-800);
+  color: var(--paper-off-white);
+  font-family: var(--font-mono);
+  -webkit-font-smoothing: antialiased;
+  overflow: hidden; /* the archive stage manages its own scroll (or none) */
+}
+
+#root {
+  height: 100%;
+  width: 100%;
+}
+
+button {
+  font-family: inherit;
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: inherit;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+::selection {
+  background: var(--paper-cream);
+  color: var(--ink-black);
+}
+
+/* Visible, brutalist-appropriate focus ring — never suppressed */
+:focus-visible {
+  outline: 2px solid var(--paper-off-white);
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+}
+
+/* small screens: the wall becomes a controlled, scrollable archive strip */
+@media (max-width: 860px) {
+  html,
+  body {
+    overflow-y: auto;
+    overflow-x: hidden;
+  }
+}

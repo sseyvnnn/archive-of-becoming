@@ -1,0 +1,25 @@
+{
+  "name": "archive-of-becoming",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Archive of Becoming — an interactive museum-archive portfolio.",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "validate:data": "node scripts/validate-data.mjs",
+    "check:imports": "node scripts/check-imports.mjs",
+    "generate:layout": "node scripts/generate-layout.mjs",
+    "scaffold:media": "node scripts/scaffold-media-folders.mjs"
+  },
+  "dependencies": {
+    "framer-motion": "^11.11.17",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "vite": "^5.4.11"
+  }
+}
